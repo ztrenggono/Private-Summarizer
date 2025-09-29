@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Summarizer Simple And Minimalist </title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="card">
+    <header style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+      <div>
+        <h1>Summarizer Private V1</h1>
+        <p class="lead">Local, Private, simple. Paste teks lalu pilih mode (Short/Medium/Long) — tekan
+          <strong>Summarize</strong>.
+        </p>
+      </div>
+      <div class="small">Private Summarizer — runs on your browser</div>
+    </header>
+
+    <div class="panel">
+      <label for="inputText" class="small">Masukkan Teks</label>
+      <textarea id="inputText" placeholder="Tempel artikel, catatan, atau teks panjang di sini..."></textarea>
+
+      <div class="slider-wrap">
+        <div style="display:flex; justify-content:space-between; align-items:center">
+          <div class="muted">Panjang ringkasan</div>
+          <div class="muted small" id="modeDesc">Medium</div>
+        </div>
+
+        <div class="mode-buttons" role="group" aria-label="Pilih panjang ringkasan">
+          <button type="button" id="modeBtn1" class="mode-pill" data-mode="1">
+            Short
+          </button>
+          <button type="button" id="modeBtn2" class="mode-pill active" data-mode="2">
+            Medium
+          </button>
+          <button type="button" id="modeBtn3" class="mode-pill" data-mode="3">
+            Long
+          </button>
+        </div>
+
+        <div class="controls" style="justify-content:space-between">
+          <div class="row">
+            <button id="summBtn" class="btn">Summarize</button>
+            <button id="exampleBtn" class="ghost">Example</button>
+            <button id="clearBtn" class="ghost">Clear</button>
+          </div>
+          <div class="small muted">Shortcut: <strong>Ctrl/Cmd + Enter</strong></div>
+        </div>
+
+        <div class="result" id="result" aria-live="polite">Hasil ringkasan muncul di sini setelah tekan
+          <strong>Summarize</strong>.
+        </div>
+
+        <div class="actions" style="margin-top:8px; justify-content:flex-start">
+          <button id="copyBtn" class="ghost">Copy</button>
+          <button id="downloadBtn" class="ghost">Download .txt</button>
+          <button id="clearResBtn" class="ghost">Clear The Result</button>
+          <div style="margin-left:auto" class="small muted" id="stats">Kalimat: 0 · Kata: 0</div>
+        </div>
+
+        <div class="orig" id="orig" aria-hidden="false"></div>
+      </div>
+    </div>
+
+    <div class="howto" aria-label="Tata cara penggunaan summarizer">
+      <h2>Tata Cara Penggunaan</h2>
+      <ol class="howto-list">
+        <li>Tempel atau ketik teks yang ingin diringkas pada kolom masukan.</li>
+        <li>Pilih panjang ringkasan: Pendek untuk inti singkat, Medium untuk seimbang, Long untuk detail.</li>
+        <li>Tekan tombol <strong>Ringkas</strong> atau gunakan pintasan <strong>Ctrl/Cmd + Enter</strong>.</li>
+        <li>Salin hasil, unduh sebagai .txt, atau bersihkan hasil bila ingin mencoba lagi.</li>
+        <li>Lihat highlight di bagian Original untuk mengetahui kalimat mana saja yang dipilih.</li>
+      </ol>
+    </div>
+
+    <footer class="note">© 2025 Zaldi Trenggono. All rights reserved.</footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
